@@ -4,4 +4,5 @@
 [Scene](https://github.com/Sergix7440/Canvas5/wiki/Scene)  
 > [Actions](https://github.com/Sergix7440/Canvas5/wiki/Actions)    
 > [Pixel Manipulation](https://github.com/Sergix7440/Canvas5/wiki/Pixel-Manipulation)    
-> [Adding Sprites and Menus](https://github.com/Sergix7440/Canvas5/wiki/Adding-Sprites-and-Menus)
+> [Adding Sprites and Menus](https://github.com/Sergix7440/Canvas5/wiki/Adding-Sprites-and-Menus)    
+[Sprite](https://github.com/Sergix7440/Canvas5/wiki/Sprite)
