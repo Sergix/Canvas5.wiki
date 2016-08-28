@@ -12,4 +12,4 @@ If you want to get the color as a CSS string, just call _getAsString_ on the obj
 `var cssColor = color.getAsString();`
 
 In this case, the string will look like this:
-`rgba(255,0,0)`
+`rgba(255,0,0,1)`
