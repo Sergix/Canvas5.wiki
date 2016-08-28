@@ -7,3 +7,4 @@
 > [Adding Sprites and Menus](https://github.com/Sergix7440/Canvas5/wiki/Adding-Sprites-and-Menus)    
 
 [Sprite](https://github.com/Sergix7440/Canvas5/wiki/Sprite)
+> [Controls](https://github.com/Sergix7440/Canvas5/wiki/Controls)
