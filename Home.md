@@ -1,3 +1,4 @@
+![Canvas5](https://raw.githubusercontent.com/Sergix7440/Canvas5/master/canvas5-logo-basic.png)
 ## Canvas5 Wiki
 
 ### Articles/Help Topics
