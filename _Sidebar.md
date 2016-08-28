@@ -11,7 +11,7 @@
 > [Sprite Sheet](https://github.com/Sergix7440/Canvas5/wiki/Sprite-Sheet)    
 
 [Colors and Images](https://github.com/Sergix7440/Canvas5/wiki/Colors-and-Images)    
-> [RGBSet](https://github.com/Sergix7440/Canvas5/wiki/RGBSet)
-> [RGBASet](https://github.com/Sergix7440/Canvas5/wiki/RGBASet)
-> [HSLSet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)
-> [HSLASet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)
+> [RGBSet](https://github.com/Sergix7440/Canvas5/wiki/RGBSet)    
+> [RGBASet](https://github.com/Sergix7440/Canvas5/wiki/RGBASet)    
+> [HSLSet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)     
+> [HSLASet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)     
