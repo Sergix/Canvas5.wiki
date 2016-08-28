@@ -2,10 +2,10 @@
 
 There are multiple object constructors for different types of CSS colors:
 
-* [RGBSet](https://github.com/Sergix7440/Canvas5/wiki)
-* [RGBASet](https://github.com/Sergix7440/Canvas5/wiki)
-* [HSLSet](https://github.com/Sergix7440/Canvas5/wiki)
-* [HSLASet](https://github.com/Sergix7440/Canvas5/wiki)
+* [RGBSet](https://github.com/Sergix7440/Canvas5/wiki/RGBSet)
+* [RGBASet](https://github.com/Sergix7440/Canvas5/wiki/RGBASet)
+* [HSLSet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)
+* [HSLASet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)
 
 ###GameImage Construct
 
