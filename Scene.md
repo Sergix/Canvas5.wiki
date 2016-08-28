@@ -24,12 +24,13 @@ Make sure that if you call this function, you have set the _currentScene_ proper
 
 That's all you need to create a Scene and render it! Put the call to `Canvas5.render` at the end of your game's code. If you want to make a custom rendering function, then put something similar to this in your code:
 
-`function render() {   
+```
+function render() {   
      myScene.update();  
      requestAnimationFrame(render);  
  }  
  render();
-`
+```
 
 If your game is a platformer, sidescroller, or any game that involves "gravity", change the update call to this:
 
