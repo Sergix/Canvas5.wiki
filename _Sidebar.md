@@ -15,3 +15,4 @@
 > [RGBASet](https://github.com/Sergix7440/Canvas5/wiki/RGBASet)    
 > [HSLSet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)     
 > [HSLASet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)     
+> [GameImage](https://github.com/Sergix7440/Canvas5/wiki/GameImage)
