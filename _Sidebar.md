@@ -8,4 +8,6 @@
 
 [Sprite](https://github.com/Sergix7440/Canvas5/wiki/Sprite)
 > [Controls](https://github.com/Sergix7440/Canvas5/wiki/Controls)    
-> [Sprite Sheet](https://github.com/Sergix7440/Canvas5/wiki/Sprite-Sheet)
+> [Sprite Sheet](https://github.com/Sergix7440/Canvas5/wiki/Sprite-Sheet)    
+
+[Colors and Images](https://github.com/Sergix7440/Canvas5/wiki/Colors-and-Images)    
