@@ -13,7 +13,8 @@
 [Primitive Shapes and Polygons](https://github.com/Sergix7440/Canvas5/wiki/Primitive-Shapes-and-Polygons)    
 > [Vector](https://github.com/Sergix7440/Canvas5/wiki/Vector)    
 > [Line](https://github.com/Sergix7440/Canvas5/wiki/Line)    
-> [Rect](https://github.com/Sergix7440/Canvas5/wiki/Rect)
+> [Rect](https://github.com/Sergix7440/Canvas5/wiki/Rect)    
+> [Circle](https://github.com/Sergix7440/Canvas5/wiki/Circle)    
 
 [Colors and Images](https://github.com/Sergix7440/Canvas5/wiki/Colors-and-Images)    
 > [RGBSet](https://github.com/Sergix7440/Canvas5/wiki/RGBSet)    
