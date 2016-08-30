@@ -1,5 +1,9 @@
 ## Canvas5 Scene Constructor
 
+### What is a _Scene_?
+
+A _scene_ is where all the objects to be drawn are to be placed so that they can be called at rendering time. _Technically_, you could draw them without using scenes, but we recommend using them as they provide a fast and efficient way to handle drawing and updating objects.
+
 ### Creating a new Scene
 To create a new `Scene` object, use the following code:
 
