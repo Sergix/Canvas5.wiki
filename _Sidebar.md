@@ -10,6 +10,10 @@
 > [Controls](https://github.com/Sergix7440/Canvas5/wiki/Controls)    
 > [Sprite Sheet](https://github.com/Sergix7440/Canvas5/wiki/Sprite-Sheet)    
 
+[Primitive Shapes and Polygons](https://github.com/Sergix7440/Canvas5/wiki/Primitive-Shapes-and-Polygons)
+> [Vector](https://github.com/Sergix7440/Canvas5/wiki/Vector)
+> [Line](https://github.com/Sergix7440/Canvas5/wiki/Line)
+
 [Colors and Images](https://github.com/Sergix7440/Canvas5/wiki/Colors-and-Images)    
 > [RGBSet](https://github.com/Sergix7440/Canvas5/wiki/RGBSet)    
 > [RGBASet](https://github.com/Sergix7440/Canvas5/wiki/RGBASet)    
