@@ -1,3 +1,7 @@
+###Vectors/Points
+
+* [Vector](https://github.com/Sergix7440/Canvas5/wiki)
+
 ###Lines and Curves
 
 * [Line](https://github.com/Sergix7440/Canvas5/wiki)
