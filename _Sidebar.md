@@ -15,6 +15,7 @@
 > [Line](https://github.com/Sergix7440/Canvas5/wiki/Line)    
 > [Rect](https://github.com/Sergix7440/Canvas5/wiki/Rect)    
 > [Circle](https://github.com/Sergix7440/Canvas5/wiki/Circle)    
+> [Polygon](https://github.com/Sergix7440/Canvas5/wiki/Polygon)    
 
 [Colors and Images](https://github.com/Sergix7440/Canvas5/wiki/Colors-and-Images)    
 > [RGBSet](https://github.com/Sergix7440/Canvas5/wiki/RGBSet)    
