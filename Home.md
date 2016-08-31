@@ -16,5 +16,4 @@ Feel free to navigate the wiki to check out whatever peeks your interest!
 #### TODO
 * Pattern construct
 * Fix collision detection
-* Split `Curve` into `BezierCurve` and `QuadraticCurve`
 
