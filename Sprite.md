@@ -13,7 +13,7 @@ var playerSpriteSheet = new SpriteSheet( playerSpriteImage, 64, 64, 500 );
 var playerSprite = new Sprite( playerSpriteImage );
 ```
 
-To create a sprite, we use a [GameImage](https://github.com/Sergix7440/Canvas5/wiki/) and a [SpriteSheet](https://github.com/Sergix7440/Canvas5/wiki) to define what it will look like when it is rendered.    
+To create a sprite, we use a [GameImage](https://github.com/Sergix7440/Canvas5/wiki/) and a [SpriteSheet](https://github.com/Sergix7440/Canvas5/wiki/Sprite-Sheet) to define what it will look like when it is rendered.    
 
 Once you have created it, [add it to the scene](https://github.com/Sergix7440/Canvas5/wiki/Adding-Sprites-and-Menus), and then it will be rendered automatically with the scene!
 
