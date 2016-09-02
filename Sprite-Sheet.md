@@ -2,7 +2,7 @@
 
 A _sprite sheet_ is an image that is used for animation, and it might look something like this:
 
-![Sprite Sheet Example](https://github.com/Sergix7440/Canvas5/blob/master/playersheet.png?raw=true)
+![Sprite Sheet Example](https://github.com/Sergix7440/Canvas5/blob/master/img/playersheet.png?raw=true)
 
 Here, each sub-image is 64 by 64 pixels, and each one is lined up in a horizontal row. When creating an image for a sprite sheet, make sure each sub-image is the same size and is lined up horizontally.
 
