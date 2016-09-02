@@ -24,7 +24,7 @@
 > [HSLASet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)     
 > [GameImage](https://github.com/Sergix7440/Canvas5/wiki/GameImage)
 
-[Gradients](https://github.com/Sergix7440/Canvas5/wiki/Gradients)
-> [ColorStop](https://github.com/Sergix7440/Canvas5/wiki/ColorStop)
-> [LinearGradient](https://github.com/Sergix7440/Canvas5/wiki/LinearGradient)
-> [RadialGradient](https://github.com/Sergix7440/Canvas5/wiki/RadialGradient)
+[Gradients](https://github.com/Sergix7440/Canvas5/wiki/Gradients)    
+> [ColorStop](https://github.com/Sergix7440/Canvas5/wiki/ColorStop)    
+> [LinearGradient](https://github.com/Sergix7440/Canvas5/wiki/LinearGradient)    
+> [RadialGradient](https://github.com/Sergix7440/Canvas5/wiki/RadialGradient)    
