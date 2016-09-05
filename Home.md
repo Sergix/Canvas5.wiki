@@ -14,6 +14,6 @@ Feel free to navigate the wiki to check out whatever peeks your interest!
 
 
 #### TODO
-* Pattern construct
-* Fix collision detection
+* Add Scene bounds property
+* Scene switching?
 
