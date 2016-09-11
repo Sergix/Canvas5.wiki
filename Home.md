@@ -14,6 +14,5 @@ Feel free to navigate the wiki to check out whatever peeks your interest!
 
 
 #### TODO
-* Add Scene bounds property
 * Scene switching?
 
