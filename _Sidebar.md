@@ -21,7 +21,7 @@
 > [RGBSet](https://github.com/Sergix7440/Canvas5/wiki/RGBSet)    
 > [RGBASet](https://github.com/Sergix7440/Canvas5/wiki/RGBASet)    
 > [HSLSet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)     
-> [HSLASet](https://github.com/Sergix7440/Canvas5/wiki/HSLSet)     
+> [HSLASet](https://github.com/Sergix7440/Canvas5/wiki/HSLASet)     
 > [GameImage](https://github.com/Sergix7440/Canvas5/wiki/GameImage)
 
 [Gradients](https://github.com/Sergix7440/Canvas5/wiki/Gradients)    
