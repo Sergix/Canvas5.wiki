@@ -7,10 +7,10 @@ A _sprite_ is simply a term that means an object that is updated and manipulated
 To create a sprite, do something similar to the following code:
 
 ```
-var playerSpriteImage = new GameImage( "player-image.png" );
-var playerSpriteSheet = new SpriteSheet( playerSpriteImage, 64, 64, 500 );    
+var playerSpriteImage = new Canvas5.GameImage( "player-image.png" );
+var playerSpriteSheet = new Canvas5.SpriteSheet( playerSpriteImage, 64, 64, 500 );    
 
-var playerSprite = new Sprite( playerSpriteImage );
+var playerSprite = new Canvas5.Sprite( playerSpriteImage );
 ```
 
 To create a sprite, we use a [GameImage](https://github.com/Sergix7440/Canvas5/wiki/GameImage) and a [SpriteSheet](https://github.com/Sergix7440/Canvas5/wiki/Sprite-Sheet) to define what it will look like when it is rendered.    
