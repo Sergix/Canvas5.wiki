@@ -6,7 +6,7 @@ A _vector_, in these terms, is simply a point on the canvas's coordinate plane. 
 
 To define a vector, simply do the following:
 
-`var point = new Vector( 0, 10 );`
+`var point = new Canvas5.Vector( 0, 10 );`
 
 The first parameter is the coordinate along the X-axis, and the second parameter is the coordinate along the Y-axis.
 
