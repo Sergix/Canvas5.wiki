@@ -9,7 +9,7 @@ Here, each sub-image is 64 by 64 pixels, and each one is lined up in a horizonta
 ###Creating a new Sprite Sheet
 
 To create a new _SpriteSheet_, do the following:    
-`var playerSpriteSheet = new SpriteSheet( image, 64, 64 );`
+`var playerSpriteSheet = new Canvas5.SpriteSheet( image, 64, 64 );`
 
 The first parameter is a [GameImage](https://github.com/Sergix7440/Canvas5/wiki) object, and the second and third parameters define each sub-image's size.
 
