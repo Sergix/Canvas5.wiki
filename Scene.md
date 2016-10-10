@@ -7,7 +7,7 @@ A _scene_ is where all the objects to be drawn are to be placed so that they can
 ### Creating a new Scene
 To create a new `Scene` object, use the following code:
 
-`var myScene = new Scene( document.getElementId("myCanvasId") );`
+`var myScene = new Canvas5.Scene( document.getElementId("myCanvasId") );`
 
 where _myCanvasID_ is the DOM element's id of the `<canvas>` tag in your HTML.
 
