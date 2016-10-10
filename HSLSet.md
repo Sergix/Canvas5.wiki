@@ -2,7 +2,7 @@
 
 To create a HSLSet object, do the following:
 
-`var color = new HSLSet( 255, 0, 0, 1 );`
+`var color = new Canvas5.HSLSet( 255, 0, 0, 1 );`
 
 The first parameter is the amount of red, the second is the amount of green, and the third is the amount of green. This  code creates a bright red color.    
 
