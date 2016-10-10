@@ -2,7 +2,7 @@
 
 To create a RGBSet object, do the following:
 
-`var color = new RGBSet( 255, 0, 0 );`
+`var color = new Canvas5.RGBSet( 255, 0, 0 );`
 
 The first parameter is the amount of red, the second is the amount of green, and the third is the amount of green. This  code creates a bright red color.    
 
