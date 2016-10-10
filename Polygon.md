@@ -3,8 +3,8 @@
 To create a new polygon, do something similar to the following:
 
 ```
-var vectors = [ new Vector( 0, 0 ), new Vector( 0, 10 ), new Vector( 10, 10 ), new Vector( 10, 0 ) ];
-var square  = new Polygon( vectors );
+var vectors = [ new Canvas5.Vector( 0, 0 ), new Canvas5.Vector( 0, 10 ), new Canvas5.Vector( 10, 10 ), new Canvas5.Vector( 10, 0 ) ];
+var square  = new Canvas5.Polygon( vectors );
 ```
 
 Here we have an array of Vectors called _vectors_. These objects define the vertices of the polygon. Then we create the actual polygon in the _square_ variable. The only parameter when calling the Polygon constructor is the array of vectors to draw the shape.
@@ -13,7 +13,7 @@ Here we have an array of Vectors called _vectors_. These objects define the vert
 
 We can change the color of the polygon by changing the color attribute to one of the Canvas5 [color sets](https://github.com/Sergix7440/Canvas5/wiki/Colors-and-Images):
 
-`square.color = new HSLSet( 255, 255, 100 );`
+`square.color = new Canvas5.HSLSet( 255, 255, 100 );`
 
 This makes the shape red.
 
