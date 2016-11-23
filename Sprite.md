@@ -10,7 +10,7 @@ To create a sprite, do something similar to the following code:
 var playerSpriteImage = new Canvas5.GameImage( "player-image.png" );
 var playerSpriteSheet = new Canvas5.SpriteSheet( playerSpriteImage, 64, 64 );    
 
-var playerSprite = new Canvas5.Sprite( playerSpriteImage );
+var playerSprite = new Canvas5.Sprite( playerSpriteSheet );
 ```
 
 To create a sprite, we use a [GameImage](https://github.com/Sergix7440/Canvas5/wiki/GameImage) and a [SpriteSheet](https://github.com/Sergix7440/Canvas5/wiki/Sprite-Sheet) to define what it will look like when it is rendered.    
