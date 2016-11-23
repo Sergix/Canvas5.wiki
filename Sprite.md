@@ -8,7 +8,7 @@ To create a sprite, do something similar to the following code:
 
 ```
 var playerSpriteImage = new Canvas5.GameImage( "player-image.png" );
-var playerSpriteSheet = new Canvas5.SpriteSheet( playerSpriteImage, 64, 64, 500 );    
+var playerSpriteSheet = new Canvas5.SpriteSheet( playerSpriteImage, 64, 64 );    
 
 var playerSprite = new Canvas5.Sprite( playerSpriteImage );
 ```
