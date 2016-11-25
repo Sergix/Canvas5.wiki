@@ -2,7 +2,7 @@
 
 To add a sprite object to a scene, use the following function call:
 
-`myScene.addSprite( mySprite );`
+`myScene.add( mySprite );`
 
 ### Adding Menus
 
