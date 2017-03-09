@@ -14,5 +14,5 @@ Feel free to navigate the wiki to check out whatever peeks your interest!
 
 
 #### TODO
-...Hmmm....
+- Add sprite animation loop interval parameter
 
