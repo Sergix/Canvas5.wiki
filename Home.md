@@ -1,7 +1,7 @@
 ![Canvas5](https://github.com/Sergix7440/Canvas5/blob/master/img/canvas5-logo-transparent.png?raw=true)
 ## Canvas5 Wiki
 
-###How do I get started?
+### How do I get started?
 
 Click [here](https://github.com/Sergix7440/Canvas5/wiki/Scene) to create a scene and render it, which is the foundation of all Canvas5 scripts.
 
