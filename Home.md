@@ -1,4 +1,3 @@
-![Canvas5](https://github.com/Sergix7440/Canvas5/blob/master/img/canvas5-logo-transparent.png?raw=true)
 ## Canvas5 Wiki
 
 ### How do I get started?
