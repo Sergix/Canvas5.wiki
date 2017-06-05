@@ -1,5 +1,4 @@
-####**Navigate Wiki**     
-***
+![Canvas5](https://sergix.github.io/img/canvas5-large.png)
 [Home](https://github.com/Sergix7440/Canvas5/wiki)  
 [Scene](https://github.com/Sergix7440/Canvas5/wiki/Scene)  
 > [Actions](https://github.com/Sergix7440/Canvas5/wiki/Actions)    
